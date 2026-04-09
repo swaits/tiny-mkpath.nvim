@@ -1,0 +1,18 @@
+*tiny-mkpath.txt*  Auto-create parent directories on save
+
+Author: Stephen Waits <https://github.com/swaits>
+License: MIT
+
+==============================================================================
+CONTENTS                                          *tiny-mkpath-contents*
+
+  1. Introduction ............................ |tiny-mkpath-introduction|
+
+==============================================================================
+1. INTRODUCTION                                *tiny-mkpath-introduction*
+
+tiny-mkpath.nvim automatically creates parent directories when saving a
+file. No configuration needed — just install and go.
+
+==============================================================================
+vim:tw=78:ts=8:ft=help:norl:
